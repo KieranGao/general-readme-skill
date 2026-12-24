@@ -11,9 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="../install/claude-code.md"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white" alt="Claude Code 연동" /></a>
-  <a href="../install/copilot.md"><img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=github&logoColor=white" alt="GitHub Copilot 연동" /></a>
-  <a href="../install/cursor.md"><img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" alt="Cursor 연동" /></a>
+  <a href="../install/codex-antigravity.md">Codex / Antigravity</a> · <a href="../install/claude-code.md">Claude Code</a> · <a href="../install/copilot.md">GitHub Copilot</a> · <a href="../install/cursor.md">Cursor</a>
 </p>
 
 <p align="center">
@@ -28,14 +26,22 @@
 
 이 저장소(디렉터리 이름 `general-readme-skill`)는 두 가지 스킬을 제공합니다. **`readme-write`**는 README를 작성하고, **`readme-update`**는 Git 변경 사항에 맞춰 README를 최신 상태로 유지합니다. 핵심 워크플로는 에이전트의 기본 읽기·검색·편집 도구만 사용합니다. 선택 사항인 오프라인 검사기에는 **Python 3.9+**가 필요하며 서드파티 패키지는 필요하지 않습니다.
 
-### readme-write 설치
+### Codex / Antigravity
+
+[Codex와 Antigravity](../install/codex-antigravity.md)에 두 스킬을 모두 설치하려면 이 저장소의 루트에서 대상 프로젝트 경로를 지정해 다음 명령을 실행하세요.
+
+```bash
+python3 install/install.py "/path/to/your/project"
+```
+
+### Claude Code · readme-write 설치
 
 `SKILL.md`, `references/`, `scripts/`를 함께 `readme-write`라는 이름의 스킬 디렉터리에 복사하세요. 상대 경로는 그대로 유지해야 하며, `SKILL.md`만 복사하면 워크플로가 불완전해집니다.
 
 ```bash
 mkdir -p .claude/skills/readme-write
 cp SKILL.md .claude/skills/readme-write/
-cp -r references/ scripts/ .claude/skills/readme-write/
+cp -R references scripts .claude/skills/readme-write/
 ```
 
 다른 프로젝트에 설치할 때는 해당 프로젝트의 스킬 디렉터리를 절대 경로로 지정하고, 기존 팀 지침을 덮어쓰지 마세요. 연동 가이드: [Claude Code](../install/claude-code.md), [GitHub Copilot](../install/copilot.md), [Cursor](../install/cursor.md). 이 가이드는 파일 배치 방법을 설명하며, 실제 로딩은 설치된 호스트에서 확인해야 합니다. 자연어 호출이 가장 범용적입니다. `/readme-write`와 `/readme`는 트리거 문구이며 슬래시 명령으로 등록된다는 보장은 없습니다.

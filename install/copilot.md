@@ -18,7 +18,7 @@ cp SKILL.md .github/copilot-instructions.md
 
 ```bash
 mkdir -p .github/copilot-instructions
-cp -r references/ scripts/ .github/copilot-instructions/
+cp -R references scripts .github/copilot-instructions/
 ```
 
 Resolve companion resources relative to `.github/copilot-instructions/`, not the workspace root. Installing only the single instructions file is insufficient. Merge into existing instructions rather than overwriting project/team conventions.

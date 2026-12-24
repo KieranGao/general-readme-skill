@@ -17,7 +17,7 @@ cp SKILL.md .cursor/rules/readme-write.mdc
 3. Copy reference files:
 
 ```bash
-cp -r references/ scripts/ .cursor/rules/
+cp -R references scripts .cursor/rules/
 ```
 
 ## Update companion

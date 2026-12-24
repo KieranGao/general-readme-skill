@@ -11,9 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="install/claude-code.md"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white" alt="Claude Code integration" /></a>
-  <a href="install/copilot.md"><img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=github&logoColor=white" alt="GitHub Copilot integration" /></a>
-  <a href="install/cursor.md"><img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" alt="Cursor integration" /></a>
+  <a href="install/codex-antigravity.md">Codex / Antigravity</a> · <a href="install/claude-code.md">Claude Code</a> · <a href="install/copilot.md">GitHub Copilot</a> · <a href="install/cursor.md">Cursor</a>
 </p>
 
 <p align="center">
@@ -28,14 +26,22 @@
 
 This repository (directory `general-readme-skill`) provides two skills: **`readme-write`** creates README files and **`readme-update`** keeps them current from Git changes. The core workflow uses native agent read/search/edit tools. The optional offline checkers need **Python 3.9+** and no third-party packages.
 
-### Install readme-write
+### Codex / Antigravity
+
+To install both skills for [Codex and Antigravity](install/codex-antigravity.md), run this command from the repository root with the path to your project.
+
+```bash
+python3 install/install.py "/path/to/your/project"
+```
+
+### Claude Code · Install readme-write
 
 Copy `SKILL.md`, `references/` and `scripts/` together into a skill directory named `readme-write`. Keep their relative paths intact; installing only `SKILL.md` leaves the workflow incomplete.
 
 ```bash
 mkdir -p .claude/skills/readme-write
 cp SKILL.md .claude/skills/readme-write/
-cp -r references/ scripts/ .claude/skills/readme-write/
+cp -R references scripts .claude/skills/readme-write/
 ```
 
 For another target project, use that project's absolute skill directory as the destination and do not overwrite existing team instructions. See the integration guides: [Claude Code](install/claude-code.md), [GitHub Copilot](install/copilot.md), [Cursor](install/cursor.md). They describe file placement; host loading must be verified in the installed host. Natural-language invocation is the portable option; `/readme-write` and `/readme` are trigger phrases, not guaranteed slash commands.

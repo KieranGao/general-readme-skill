@@ -11,9 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="../install/claude-code.md"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white" alt="Интеграция с Claude Code" /></a>
-  <a href="../install/copilot.md"><img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=github&logoColor=white" alt="Интеграция с GitHub Copilot" /></a>
-  <a href="../install/cursor.md"><img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" alt="Интеграция с Cursor" /></a>
+  <a href="../install/codex-antigravity.md">Codex / Antigravity</a> · <a href="../install/claude-code.md">Claude Code</a> · <a href="../install/copilot.md">GitHub Copilot</a> · <a href="../install/cursor.md">Cursor</a>
 </p>
 
 <p align="center">
@@ -28,14 +26,22 @@
 
 Этот репозиторий (каталог `general-readme-skill`) содержит два скилла: **`readme-write`** создаёт README, а **`readme-update`** поддерживает их актуальными по изменениям в Git. Основной процесс использует только штатные инструменты агента для чтения, поиска и редактирования. Необязательным офлайн-проверкам нужен **Python 3.9+**, сторонние пакеты не требуются.
 
-### Установка readme-write
+### Codex / Antigravity
+
+Чтобы установить оба навыка для [Codex и Antigravity](../install/codex-antigravity.md), выполните команду в корне этого репозитория, указав путь к своему проекту.
+
+```bash
+python3 install/install.py "/path/to/your/project"
+```
+
+### Claude Code · Установка readme-write
 
 Скопируйте `SKILL.md`, `references/` и `scripts/` вместе в каталог скилла с именем `readme-write`. Сохраняйте относительные пути: если скопировать только `SKILL.md`, процесс будет неполным.
 
 ```bash
 mkdir -p .claude/skills/readme-write
 cp SKILL.md .claude/skills/readme-write/
-cp -r references/ scripts/ .claude/skills/readme-write/
+cp -R references scripts .claude/skills/readme-write/
 ```
 
 Для другого проекта укажите абсолютный путь к каталогу скиллов этого проекта и не перезаписывайте существующие инструкции команды. Руководства по интеграции: [Claude Code](../install/claude-code.md), [GitHub Copilot](../install/copilot.md), [Cursor](../install/cursor.md). Они описывают размещение файлов; фактическую загрузку нужно проверять в установленном хосте. Универсальный способ — вызов естественным языком; `/readme-write` и `/readme` — это триггерные фразы, а не гарантированные слэш-команды.

@@ -11,9 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="../install/claude-code.md"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white" alt="Claude Code 集成" /></a>
-  <a href="../install/copilot.md"><img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=github&logoColor=white" alt="GitHub Copilot 集成" /></a>
-  <a href="../install/cursor.md"><img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" alt="Cursor 集成" /></a>
+  <a href="../install/codex-antigravity.md">Codex / Antigravity</a> · <a href="../install/claude-code.md">Claude Code</a> · <a href="../install/copilot.md">GitHub Copilot</a> · <a href="../install/cursor.md">Cursor</a>
 </p>
 
 <p align="center">
@@ -28,14 +26,22 @@
 
 本仓库（目录名 `general-readme-skill`）提供两个 skill：**`readme-write`** 负责创建 README，**`readme-update`** 负责根据 Git 变更保持 README 最新。核心流程只依赖 agent 原生的读取、搜索和编辑工具。可选的离线检查器需要 **Python 3.9+**，不需要第三方包。
 
-### 安装 readme-write
+### Codex / Antigravity
+
+在本仓库根目录运行以下命令，将路径替换为目标项目目录，即可为 [Codex 和 Antigravity](../install/codex-antigravity.md) 安装两个技能。
+
+```bash
+python3 install/install.py "/path/to/your/project"
+```
+
+### Claude Code · 安装 readme-write
 
 将 `SKILL.md`、`references/` 和 `scripts/` 一起放进名为 `readme-write` 的 skill 目录，保持相对路径不变；只复制 `SKILL.md` 会让流程不完整。
 
 ```bash
 mkdir -p .claude/skills/readme-write
 cp SKILL.md .claude/skills/readme-write/
-cp -r references/ scripts/ .claude/skills/readme-write/
+cp -R references scripts .claude/skills/readme-write/
 ```
 
 安装到其他项目时，把目标改为该项目的绝对 skill 目录，并且不要覆盖已有团队指令。参考安装指南：[Claude Code](../install/claude-code.md)、[GitHub Copilot](../install/copilot.md)、[Cursor](../install/cursor.md)。这些指南说明文件放置方式，实际加载仍需在对应宿主中验证。自然语言调用最通用；`/readme-write` 和 `/readme` 是触发文本，不保证是已注册的斜杠命令。
