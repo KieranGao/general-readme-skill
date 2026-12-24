@@ -2,7 +2,7 @@
 <p align="center">
   <strong>使用 AI 编程助手生成和更新有项目依据的 README 文件</strong>
   <br />
-  <em>v2.0.0 · 偏好确认 · Git 增量更新 · 多平台 · 多语言</em>
+  <em>v2.1.0 · 偏好确认 · Git 增量更新 · 多平台 · 多语言</em>
 </p>
 
 <p align="center">

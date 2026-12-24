@@ -1,7 +1,7 @@
 ---
 name: readme-write
 description: 'Generate or redesign evidence-based README files for apps, libraries, CLIs, monorepos, and agent skills. This skill should be used for /readme-write, /readme, generate readme, write readme, improve readme, 帮我写 README, 美化 README, README を書いて, README 작성해 줘, напиши README, or their equivalents in any language. Confirm reader and visual preferences before generation; every README includes a source-backed flowchart, and every language edition keeps identical content apart from the language. Git-driven updates are routed to the companion readme-update skill.'
-version: 2.0.0
+version: 2.1.0
 tags: documentation, readme, preferences, evidence, design
 ---
 

@@ -2,7 +2,7 @@
 <p align="center">
   <strong>Create and update evidence-based README files with AI coding assistants</strong>
   <br />
-  <em>v2.0.0 · Preference Confirmation · Git-Aware Updates · Multi-Platform · Multi-Language</em>
+  <em>v2.1.0 · Preference Confirmation · Git-Aware Updates · Multi-Platform · Multi-Language</em>
 </p>
 
 <p align="center">

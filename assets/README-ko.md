@@ -2,7 +2,7 @@
 <p align="center">
   <strong>AI 코딩 어시스턴트로 근거에 기반한 README를 작성하고 업데이트합니다</strong>
   <br />
-  <em>v2.0.0 · 설정 확인 · Git 변경 기반 업데이트 · 멀티 플랫폼 · 다국어 지원</em>
+  <em>v2.1.0 · 설정 확인 · Git 변경 기반 업데이트 · 멀티 플랫폼 · 다국어 지원</em>
 </p>
 
 <p align="center">
