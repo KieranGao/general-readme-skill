@@ -9,7 +9,7 @@ Copy the skill files to your project:
 ```bash
 mkdir -p .claude/skills/readme-write
 cp SKILL.md .claude/skills/readme-write/
-cp -r references/ scripts/ .claude/skills/readme-write/
+cp -R references scripts .claude/skills/readme-write/
 ```
 
 ## Global Installation
@@ -19,7 +19,7 @@ To make the skill available across all your projects:
 ```bash
 mkdir -p ~/.claude/skills/readme-write
 cp SKILL.md ~/.claude/skills/readme-write/
-cp -r references/ scripts/ ~/.claude/skills/readme-write/
+cp -R references scripts ~/.claude/skills/readme-write/
 ```
 
 ## Update companion

@@ -324,7 +324,7 @@ class SkillContract(unittest.TestCase):
         self.assertIn("Output invariants", content)
         self.assertIn("Always include a flowchart", content)
         self.assertIn("identical except the language", content)
-        self.assertIn("version: 2.0.0", content)
+        self.assertIn("version: 2.1.0", content)
         self.assertLess(content.index("Non-negotiable entry gate"), content.index("## Workflow"))
         self.assertIn("End the turn and wait", content)
         self.assertNotIn("If the user provides no configuration, use these defaults", content)
